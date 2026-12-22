@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 124" fill="none">
+  <defs>
+    <linearGradient id="cbt_blue_grad" x1="20" y1="20" x2="290" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F3D91"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="cbt_green_grad" x1="295" y1="28" x2="392" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#047857"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Engranaje + Letra C con barra horizontal extendida -->
+  <path
+    d="M150 40H108C85 40 69 52 63 72C57 92 71 106 96 106H298L304 92H97C84 92 78 84 82 72C86 59 96 54 111 54H145L150 40Z"
+    fill="url(#cbt_blue_grad)"
+  />
+  <!-- Dientes del engranaje sobre la C -->
+  <path
+    d="M134 25L146 27L143 41H131L134 25Z
+       M109 22L122 21L122 39L110 41L109 22Z
+       M83 27L95 23L100 41L89 45L83 27Z
+       M60 40L70 33L80 48L71 55L60 40Z
+       M45 60L51 49L67 58L61 69L45 60Z
+       M40 84L42 72L60 76L58 88L40 84Z"
+    fill="url(#cbt_blue_grad)"
+  />
+
+  <!-- Letra B (itálica geométrica) -->
+  <path
+    d="M154 38H206C222 38 231 45 228 57C226 65 220 69 212 71C221 73 226 79 223 89C220 100 208 106 190 106H139L154 38ZM171 65H197C204 65 208 62 209 57C210 52 206 50 199 50H174L171 65ZM164 94H192C200 94 204 91 206 85C207 79 203 77 195 77H168L164 94Z"
+    fill="url(#cbt_blue_grad)"
+  />
+
+  <!-- Letra T (itálica geométrica) -->
+  <path
+    d="M235 38H318L314 52H281L269 106H249L261 52H231L235 38Z"
+    fill="url(#cbt_blue_grad)"
+  />
+
+  <!-- Figura dinámica estilizada (verde esmeralda institucional) -->
+  <circle cx="378" cy="40" r="8.5" fill="url(#cbt_green_grad)"/>
+  <path
+    d="M322 32C344 33 361 45 366 64C370 79 364 95 351 107C356 90 355 72 346 57C339 45 330 37 322 32Z"
+    fill="url(#cbt_green_grad)"
+  />
+  <path
+    d="M353 68C337 68 323 76 317 91C313 102 318 113 330 118C324 108 324 96 330 87C336 78 345 73 353 68Z"
+    fill="url(#cbt_green_grad)"
+  />
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="18" fill="#EEF2F6"/>
+  <rect x="3" y="3" width="58" height="58" rx="15" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2"/>
+  <path
+    d="M42 21H31C23 21 18 26 16.5 32.5C15 39 20 44 28.5 44H47L49.5 38.5H29C24.5 38.5 22.5 36 23.5 32C24.5 28 28 26.5 33 26.5H40L42 21Z"
+    fill="url(#fav_blue)"
+  />
+  <path
+    d="M36 14L40 15L39 20H35L36 14ZM27 13L31.5 13L31.5 19L27.5 19.5L27 13ZM18 16L22.5 14L24.5 20L20.5 21.5L18 16ZM11.5 22L15 19L19 24L15.5 27L11.5 22ZM8.5 30.5L10.5 26.5L16 29.5L14 33.5L8.5 30.5Z"
+    fill="url(#fav_blue)"
+  />
+  <circle cx="51" cy="21" r="3.8" fill="url(#fav_green)"/>
+  <path
+    d="M39 18C45 19 49.5 23.5 51 30C52 35 50 40.5 45.5 44.5C47.5 38.5 47 32.5 44.5 27.5C42.5 23 40.5 20 39 18Z"
+    fill="url(#fav_green)"
+  />
+  <defs>
+    <linearGradient id="fav_blue" x1="9" y1="13" x2="49" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F3D91"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="fav_green" x1="39" y1="18" x2="52" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#047857"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+</svg>

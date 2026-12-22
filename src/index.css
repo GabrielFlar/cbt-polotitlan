@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-ice: #CBD8E9;
+  --color-ice-light: #DFEAFA;
+  --color-ice-dark: #BACADF;
+  --color-ink: #0F274A;
+  --color-ink-muted: #334155;
+  --color-brand-blue: #0F3D91;
+  --color-brand-cobalt: #1D4ED8;
+  --color-brand-teal: #047857;
+  --color-brand-emerald: #10B981;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6.5rem;
+    font-family: var(--font-sans);
+    background-color: #CBD8E9;
+    color: #0F274A;
+  }
+
+  body {
+    background: linear-gradient(180deg, #B5C9E2 0%, #C2D4EA 48%, #AEBFD8 100%);
+    color: #0F274A;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sans);
+    letter-spacing: -0.02em;
+  }
+
+  p, li, input, textarea, select {
+    font-family: var(--font-body);
+  }
+
+  :focus-visible {
+    outline: 2px solid #0F3D91;
+    outline-offset: 3px;
+  }
+}
+
+/* ============================================================
+   Soft UI con presencia institucional Azul Rey & Verde Esmeralda
+   ============================================================ */
+
+.neu-surface {
+  background: linear-gradient(145deg, #D0DFEF 0%, #B8CBE1 100%);
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  box-shadow:
+    -6px -6px 14px rgba(255, 255, 255, 0.52),
+    7px 7px 16px rgba(15, 39, 74, 0.22);
+}
+
+.neu-card {
+  background: linear-gradient(145deg, #D2E1F0 0%, #B9CCE2 100%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow:
+    -8px -8px 20px rgba(255, 255, 255, 0.55),
+    10px 10px 22px rgba(15, 39, 74, 0.24);
+}
+
+.neu-card-hover {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.32s ease;
+}
+
+.neu-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.9);
+  box-shadow:
+    -10px -10px 24px rgba(255, 255, 255, 0.72),
+    14px 16px 28px rgba(15, 61, 145, 0.26);
+}
+
+.neu-navbar {
+  background: rgba(209, 223, 240, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    -6px -6px 16px rgba(255, 255, 255, 0.65),
+    10px 12px 26px rgba(15, 39, 74, 0.22);
+}
+
+.neu-inset {
+  background: #B0C3DA;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow:
+    inset 4px 4px 9px rgba(15, 39, 74, 0.26),
+    inset -4px -4px 9px rgba(255, 255, 255, 0.55);
+}
+
+.neu-pill {
+  background: linear-gradient(145deg, #D5E3F2 0%, #BCCEE3 100%);
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  box-shadow:
+    -4px -4px 10px rgba(255, 255, 255, 0.55),
+    4px 4px 10px rgba(15, 39, 74, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+
+.neu-pill:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    -6px -6px 12px rgba(255, 255, 255, 0.78),
+    6px 6px 14px rgba(15, 61, 145, 0.24);
+}
+
+.neu-pill:active {
+  transform: translateY(0);
+  box-shadow:
+    inset 3px 3px 7px rgba(15, 39, 74, 0.24),
+    inset -3px -3px 7px rgba(255, 255, 255, 0.65);
+}
+
+.neu-btn-primary {
+  background: linear-gradient(135deg, #0B2D6E 0%, #0F3D91 46%, #047857 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    -4px -4px 12px rgba(255, 255, 255, 0.55),
+    6px 10px 22px rgba(11, 45, 110, 0.38),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.24s ease,
+    filter 0.24s ease;
+}
+
+.neu-btn-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+  box-shadow:
+    -6px -6px 14px rgba(255, 255, 255, 0.65),
+    8px 14px 28px rgba(4, 120, 87, 0.38),
+    inset 0 1px 1px rgba(255, 255, 255, 0.45);
+}
+
+.neu-btn-primary:active {
+  transform: translateY(0);
+  box-shadow:
+    inset 2px 3px 8px rgba(15, 23, 42, 0.35),
+    4px 6px 14px rgba(15, 61, 145, 0.28);
+}
+
+.neu-institutional-banner {
+  background: linear-gradient(135deg, #0B2559 0%, #0F3D91 54%, #065F46 100%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    -6px -6px 16px rgba(255, 255, 255, 0.52),
+    12px 14px 28px rgba(11, 37, 89, 0.35);
+}
+
+/* ============================================================
+   3D / Isometric Scene Helpers
+   ============================================================ */
+
+.iso-perspective {
+  perspective: 1200px;
+}
+
+.iso-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.iso-card-base {
+  transform: rotateX(54deg) rotateZ(-36deg);
+  transform-style: preserve-3d;
+}
+
+/* ============================================================
+   Toques navideños
+   ============================================================ */
+
+.snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, #ffffff 0%, rgba(255, 255, 255, 0.55) 70%, transparent 100%);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.8);
+  animation-name: snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+@keyframes snow-fall {
+  0% {
+    transform: translate3d(0, -5vh, 0);
+  }
+  50% {
+    transform: translate3d(calc(var(--drift, 20px) * 0.5), 55vh, 0);
+  }
+  100% {
+    transform: translate3d(var(--drift, 20px), 108vh, 0);
+  }
+}
+
+.xmas-bulb {
+  display: block;
+  width: 8px;
+  height: 11px;
+  border-radius: 50% 50% 55% 55%;
+  box-shadow: 0 0 8px 1px currentColor;
+  animation: xmas-twinkle 2.1s ease-in-out infinite;
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% {
+    opacity: 1;
+    filter: brightness(1.15);
+  }
+  50% {
+    opacity: 0.45;
+    filter: brightness(0.8);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall {
+    display: none;
+  }
+
+  .xmas-bulb {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .neu-card-hover:hover,
+  .neu-pill:hover,
+  .neu-btn-primary:hover {
+    transform: none;
+  }
+}
