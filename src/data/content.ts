@@ -253,7 +253,7 @@ export const aboutContent: AboutSectionContent = {
     facts: [
       { label: 'Trayectoria', value: 'Fundado en 2001' },
       { label: 'Estudiantado', value: '120  alumnos' },
-      { label: 'Docentes', value: '~ 30  profesores' },],
+      { label: 'Docentes', value: '30  profesores' },],
   },
   pillars: [
     {
@@ -615,9 +615,9 @@ export const contactContent: ContactContent = {
     {
       id: 'correo',
       label: 'Correo Electrónico',
-      value: 'cbtcelayita@hotmail.com',
+      value: '15ECT0095M.CBT@edugem.gob.mx',
       sublabel: 'Atención e información institucional',
-      href: 'mailto:cbtcelayita@hotmail.com',
+      href: 'mailto:15ECT0095M.CBT@edugem.gob.mx',
     },
     {
       id: 'telefono',
@@ -656,8 +656,8 @@ export const contactContent: ContactContent = {
     {
       id: 'email',
       label: 'Correo',
-      handle: 'cbtcelayita@hotmail.com',
-      href: 'mailto:cbtcelayita@hotmail.com',
+      handle: '15ECT0095M.CBT@edugem.gob.mx',
+      href: 'mailto:15ECT0095M.CBT@edugem.gob.mx',
     },
   ],
 };
