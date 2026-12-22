@@ -9,7 +9,7 @@ interface CbtLogoProps {
 export function CbtLogo({ variant = 'icon', className = '' }: CbtLogoProps) {
   return (
     <img
-      src="/images/logo-cbt.svg"
+      src={`${import.meta.env.BASE_URL}images/logo-cbt.svg`}
       alt="Logotipo CBT"
       className={
         className || (variant === 'full' ? 'h-10 w-auto' : 'h-7 w-auto')

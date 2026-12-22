@@ -241,7 +241,7 @@ export const aboutContent: AboutSectionContent = {
     description:
       'Institución pública de bachillerato tecnológico fundada en 2001, con una comunidad superior a 350 estudiantes y cerca de 50 docentes comprometidos con el desarrollo académico y técnico.',
     mascot: {
-      src: '/images/mascota-lobos-futbol.png',
+      src: `${import.meta.env.BASE_URL}images/mascota-lobos-futbol.png`,
       alt: 'Mascota Lobos CBT con pans deportivo haciendo dominadas con balón de fútbol',
       title: 'Comunidad Lobos CBT',
       subtitle: 'Identidad, compañerismo y espíritu deportivo estudiantil',
@@ -252,9 +252,8 @@ export const aboutContent: AboutSectionContent = {
     },
     facts: [
       { label: 'Trayectoria', value: 'Fundado en 2001' },
-      { label: 'Estudiantado', value: '+350 alumnos' },
-      { label: 'Docentes', value: '~50 profesores' },
-    ],
+      { label: 'Estudiantado', value: '120  alumnos' },
+      { label: 'Docentes', value: '~ 30  profesores' },],
   },
   pillars: [
     {

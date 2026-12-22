@@ -42,7 +42,7 @@ export function NewsSection() {
               className="hidden shrink-0 sm:block"
             >
               <img
-                src="/images/mascota-lobos-aviso.png"
+                src={`${import.meta.env.BASE_URL}images/mascota-lobos-aviso.png`}
                 alt="Mascota Lobos CBT saludando en avisos"
                 loading="lazy"
                 className="h-32 w-auto object-contain drop-shadow-[0_12px_18px_rgba(15,39,74,0.28)] lg:h-36"

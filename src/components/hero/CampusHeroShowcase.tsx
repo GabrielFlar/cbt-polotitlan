@@ -22,7 +22,7 @@ export function CampusHeroShowcase() {
         <div className="relative overflow-hidden rounded-[1.5rem] border-2 border-[#0F3D91]/20 bg-[#0B2559]">
           <div className="relative aspect-[4/3] w-full overflow-hidden">
             <img
-              src="/images/entradacbt.png"
+              src={`${import.meta.env.BASE_URL}images/entradacbt.png`}
               alt="Entrada principal del Centro de Bachillerato Tecnológico Polotitlán"
               fetchPriority="high"
               className="h-full w-full object-cover"
@@ -45,7 +45,7 @@ export function CampusHeroShowcase() {
           <motion.img
             animate={{ y: [0, -6, 0] }}
             transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
-            src="/images/mascota-lobos-cbt.png"
+            src={`${import.meta.env.BASE_URL}images/mascota-lobos-cbt.png`}
             alt="Mascota Lobos CBT con sudadera institucional dando la bienvenida"
             className="h-auto w-full object-contain drop-shadow-[0_18px_24px_rgba(11,37,89,0.42)] will-change-transform"
           />
